@@ -1,1 +1,91 @@
-
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <meta name="description" content="Koko Technology Solutions: servicio técnico para celulares, tablets, computadoras, laptops e impresoras.">
+  <title>Koko Technology Solutions | Servicio técnico</title>
+  <style>
+    :root{--bg:#071426;--panel:#0d2038;--panel2:#102944;--cyan:#42d7f5;--blue:#3687ff;--white:#f4f8ff;--muted:#a8b8cc;--line:rgba(173,205,238,.15)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(7,20,38,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.2px}
+    .mark{width:39px;height:39px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--cyan),var(--blue));color:#061426;font-size:21px;font-weight:950}
+    .brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.7px;margin-top:2px}
+    .links{display:flex;gap:25px;color:#c7d5e6;font-size:14px}.links a:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:12px;font-weight:750;background:linear-gradient(110deg,var(--cyan),#65aaff);color:#061426;border:0;cursor:pointer;transition:.2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.ghost{background:transparent;color:var(--white);border:1px solid var(--line)}
+    .hero{padding:92px 0 80px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:520px;height:520px;right:-130px;top:-180px;background:radial-gradient(circle,rgba(45,177,255,.2),transparent 68%);pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center;position:relative}
+    .eyebrow{color:var(--cyan);font-size:12px;letter-spacing:2.4px;font-weight:800;text-transform:uppercase}
+    h1{font-size:clamp(42px,6vw,70px);line-height:1.03;letter-spacing:-2.7px;margin:18px 0}
+    h1 span{background:linear-gradient(100deg,var(--cyan),#8bb8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{color:var(--muted);font-size:17px;line-height:1.75;max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}
+    .visual{min-height:340px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,rgba(23,56,88,.92),rgba(9,26,47,.96));display:grid;place-items:center;position:relative;overflow:hidden}
+    .visual:before,.visual:after{content:"";position:absolute;border:1px solid rgba(66,215,245,.17);border-radius:50%;width:270px;height:270px}.visual:after{width:350px;height:350px}
+    .device{position:relative;z-index:1;width:190px;height:240px;border:7px solid #b9d5ed;border-radius:25px;background:linear-gradient(150deg,#102b48,#061321);box-shadow:0 25px 60px #020812;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px}
+    .device .screen{width:100px;height:145px;border-radius:8px;background:linear-gradient(145deg,#153e65,#0b172a);border:1px solid #4caee4;display:grid;place-items:center;color:var(--cyan);font-size:42px}
+    .device small{font-size:10px;letter-spacing:2px;color:#b5cbe0}
+    section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head h2{font-size:clamp(30px,4vw,42px);letter-spacing:-1.2px;margin:12px 0}.section-head p{color:var(--muted);line-height:1.7}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service{padding:25px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(150deg,var(--panel),#0a1a2d);transition:.22s}
+    .service:hover{transform:translateY(-5px);border-color:rgba(66,215,245,.5)}.ico{width:47px;height:47px;border-radius:14px;display:grid;place-items:center;background:rgba(66,215,245,.12);font-size:23px;margin-bottom:17px}
+    .service h3{margin:0 0 9px;font-size:18px}.service p{margin:0;color:var(--muted);font-size:14px;line-height:1.65}
+    .extra{margin-top:20px;padding:19px 22px;border-radius:15px;background:rgba(54,135,255,.09);border:1px solid rgba(54,135,255,.22);color:#c6d7ec;text-align:center;line-height:1.65}
+    .why{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.why article{padding:22px;border-radius:16px;background:var(--panel);border:1px solid var(--line)}.why b{display:block;margin:0 0 8px}.why p{color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+    .contact{background:linear-gradient(140deg,#0e2947,#09182b);border:1px solid var(--line);border-radius:25px;padding:42px;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+    .contact h2{font-size:35px;letter-spacing:-1px;margin:10px 0}.contact p{color:var(--muted);line-height:1.7}.contact-info{display:grid;gap:13px}.contact-line{padding:15px 17px;border:1px solid var(--line);border-radius:12px;background:rgba(4,15,28,.35);color:#d9e7f5}
+    footer{padding:27px 0;border-top:1px solid var(--line);color:#8fa4bb;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero-grid,.contact{grid-template-columns:1fr}.visual{min-height:290px}.grid{grid-template-columns:repeat(2,1fr)}.why{grid-template-columns:1fr}}
+    @media(max-width:560px){.links{display:none}.hero{padding:65px 0 55px}section{padding:58px 0}.grid{grid-template-columns:1fr}.contact{padding:27px 22px}.brand{font-size:14px}h1{letter-spacing:-1.8px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#inicio"><span class="mark">K</span><span>KOKO TECHNOLOGY<small>SOLUTIONS</small></span></a>
+  <div class="links"><a href="#servicios">Servicios</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></div>
+  <a class="btn" href="#contacto">Contáctanos ↗</a>
+</nav></div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap hero-grid">
+  <div><div class="eyebrow">Servicio técnico especializado</div><h1>La tecnología<br>en buenas <span>manos.</span></h1>
+  <p class="lead">Reparamos y damos mantenimiento a tus dispositivos para que vuelvas a utilizarlos con tranquilidad. Atención para celulares, tablets, computadoras, laptops e impresoras.</p>
+  <div class="actions"><a class="btn" href="#contacto">Solicitar atención ↗</a><a class="btn ghost" href="#servicios">Ver servicios</a></div></div>
+  <div class="visual" aria-label="Ilustración de un dispositivo tecnológico"><div class="device"><div class="screen">⌘</div><small>KOKO TECH</small></div></div>
+</div></section>
+<section id="servicios"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Lo que hacemos</div><h2>Soluciones para tus dispositivos</h2><p>Cuéntanos qué problema presenta tu equipo. Revisamos cada caso para orientarte sobre la reparación adecuada.</p></div>
+  <div class="grid">
+    <article class="service"><div class="ico">📱</div><h3>Celulares</h3><p>Diagnóstico, mantenimiento y reparación de teléfonos móviles.</p></article>
+    <article class="service"><div class="ico">▣</div><h3>Tablets</h3><p>Revisión y servicio técnico para tablets de distintas marcas.</p></article>
+    <article class="service"><div class="ico">🖥️</div><h3>Computadoras</h3><p>Soporte, mantenimiento y solución de problemas en equipos de escritorio.</p></article>
+    <article class="service"><div class="ico">💻</div><h3>Laptops</h3><p>Diagnóstico y mantenimiento para computadoras portátiles.</p></article>
+    <article class="service"><div class="ico">🖨️</div><h3>Impresoras</h3><p>Revisión, mantenimiento y solución de fallas de impresión.</p></article>
+    <article class="service"><div class="ico">⚙️</div><h3>Otros equipos</h3><p>¿Tienes otro dispositivo? Consúltanos y evaluaremos si podemos ayudarte.</p></article>
+  </div>
+  <div class="extra">¿No encuentras tu equipo en la lista? <b>Escríbenos</b>. Podemos orientarte sobre el servicio que necesitas.</div>
+</div></section>
+<section id="nosotros"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Koko Technology Solutions</div><h2>Atención clara, soluciones prácticas</h2><p>Queremos que tengas una experiencia sencilla: nos explicas qué sucede con tu equipo, coordinamos una revisión y te informamos sobre las opciones disponibles.</p></div>
+  <div class="why"><article><b>Diagnóstico primero</b><p>Revisamos el problema antes de proponerte una solución.</p></article><article><b>Comunicación directa</b><p>Te explicamos el estado de tu equipo de forma clara.</p></article><article><b>Distintos dispositivos</b><p>Atendemos equipos personales y de trabajo en un solo lugar.</p></article></div>
+</div></section>
+<section id="contacto"><div class="wrap"><div class="contact">
+  <div><div class="eyebrow">Hablemos</div><h2>¿Tu equipo necesita ayuda?</h2><p>Contáctanos para consultar por un servicio, coordinar una revisión o preguntar por tu dispositivo.</p><a class="btn" id="waButton" href="#" target="_blank" rel="noopener">Escribir por WhatsApp ↗</a></div>
+  <div class="contact-info"><div class="contact-line">📞 <b>WhatsApp:</b> <span id="phoneText">Agregar número</span></div><div class="contact-line">📍 <b>Dirección:</b> <span id="addressText">Agregar dirección o ciudad</span></div><div class="contact-line">🕒 <b>Horario:</b> <span id="hoursText">Consultar disponibilidad</span></div><div class="contact-line">✉️ <b>Correo:</b> <span id="emailText">Agregar correo (opcional)</span></div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Koko Technology Solutions</span><span>Servicio técnico · Atención cercana</span></div></footer>
+<script>
+  // PERSONALIZA estos datos cuando tengas la información del negocio.
+  const BUSINESS = { whatsapp: "", address: "", hours: "", email: "" };
+  document.getElementById("year").textContent = new Date().getFullYear();
+  document.getElementById("phoneText").textContent = BUSINESS.whatsapp || "Agregar número";
+  document.getElementById("addressText").textContent = BUSINESS.address || "Agregar dirección o ciudad";
+  document.getElementById("hoursText").textContent = BUSINESS.hours || "Consultar disponibilidad";
+  document.getElementById("emailText").textContent = BUSINESS.email || "Agregar correo (opcional)";
+  const wa = document.getElementById("waButton");
+  wa.href = BUSINESS.whatsapp ? "https://wa.me/" + BUSINESS.whatsapp + "?text=" + encodeURIComponent("Hola, quisiera consultar por un servicio técnico.") : "https://wa.me/?text=" + encodeURIComponent("Hola, quisiera consultar por un servicio técnico de Koko Technology Solutions.");
+</script>
+</body>
+</html>
